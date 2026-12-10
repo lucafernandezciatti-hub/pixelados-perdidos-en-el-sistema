@@ -4,7 +4,7 @@ Prototipo jugable del videojuego de **Pixelados**, hecho para el final de *IA Ge
 Grupo 03 — Donna Liporace y Luca Fernández Ciatti.
 
 **▶ Jugar:** abrí `index.html` en cualquier navegador (no necesita instalar nada), o entrá a la versión publicada en GitHub Pages:
-`https://<usuario>.github.io/pixelados-perdidos-en-el-sistema/`
+**[lucafernandezciatti-hub.github.io/pixelados-perdidos-en-el-sistema](https://lucafernandezciatti-hub.github.io/pixelados-perdidos-en-el-sistema/)**
 
 ## De qué se trata
 
