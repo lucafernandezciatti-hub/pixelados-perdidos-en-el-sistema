@@ -12,10 +12,10 @@ Luca y Donna quedan atrapados dentro de un videojuego que se glitcheó. Bitsy, l
 
 | Acto | Mundo | Tipo de juego |
 |---|---|---|
-| 1 | Reino del plomero → castillo con lava | Plataformas |
-| 2 | Gotham bajo la lluvia | Beat 'em up contra matones y virus |
+| 1 | Pradera del plomero → castillo con lava | Plataformas |
+| 2 | Gotham bajo la lluvia | Beat 'em up contra matones |
 | 3 | Hogwarts | Escobas contra oleadas de dementores |
-| 4 | Los tres mundos mezclados | Plataformas cambiando de versión + jefe final |
+| 4 | Los tres mundos mezclados | Plataformas cambiando de versión |
 
 Antes de cada acto elegís personaje (Luca o Donna) y Bitsy te da un tutorial con las movidas de ese mundo.
 
@@ -27,7 +27,7 @@ Podés cambiar de versión en cualquier momento, y cada una vence a un solo tipo
 - **Batman** — tumba matones a piñas.
 - **Hogwarts** — baja dementores con hechizos.
 
-El jefe final (el virus) alterna entre esos tres modos, así que hay que ir cambiando de versión para ganarle.
+Los enemigos vienen mezclados, así que hay que ir cambiando de versión sobre la marcha hasta llegar al portal.
 
 ## Controles
 
@@ -65,8 +65,8 @@ Inicio del pedido de la hoja de HUD a Gemini (las otras tres hojas se pidieron e
 ## Estructura del repo
 
 ```
-index.html                  el juego (última versión, v1.8)
-versiones/                  versiones anteriores del prototipo (v1.0 a v1.8)
+index.html                  el juego (última versión, v1.10)
+versiones/                  versiones anteriores del prototipo (v1.0 a v1.10)
 sprites/finales/hojas/      hojas de animación ya recortadas y sin fondo
 sprites/finales/ui/         elementos de interfaz (corazones, teclas, paneles, botones…)
 sprites/finales/bitsy/      Bitsy de cada mundo, limpias
@@ -79,6 +79,8 @@ sprites/originales/         lo que salió de la IA antes de procesar:
 
 ## Versiones
 
+- **v1.10** — segunda ronda de playtest: la puerta del castillo funciona como transición, bloques que sueltan corazones, acto 4 sin jefe (termina en el portal), botón para salir desde el mapa, dementores que arrancan más arriba.
+- **v1.9** — cambios del primer playtest: el juego se ve dentro de una compu vieja, portada e historia nuevas, acto 1 más largo con entrada al castillo, Gotham solo con matones, salida por el portal en Hogwarts y ajustes del acto 4.
 - **v1.8** — interfaz nueva generada con Gemini.
 - **v1.7** — acto 4 con cambio de versión, jefe de tres modos, hongo y dementor animados.
 - **v1.6** — Donna Harry Potter animada.
